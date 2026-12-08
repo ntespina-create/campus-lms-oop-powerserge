@@ -6,5 +6,5 @@
 
 - # Practical 2
 - [essay-task](./essay_task.py)
-- [base-task](./base_task.py)
+- [quiz-task](./quiz_task.py)
 - [main](./Main.py)
