@@ -4,12 +4,12 @@ from base_task import AcademicTask
 class Quiz(AcademicTask):
     def __init__(self, title: str, max_points: int, total_questions: int) -> None:
         super().__init__(title, max_points)
-        self.__total_questions: int = total_questions
-        self.correct_answers: int = 0
+        self.__total_questions = total_questions
+        self.correct_answers = 0
 
     def submit_work(self, correct_answers: int) -> None:
         self.correct_answers = correct_answers
-        print(f"Quiz submitted: {self.title}")
+        print("Quiz submitted:", self.title)
 
     def grade_work(self) -> float:
         self.is_graded = True
@@ -18,7 +18,6 @@ class Quiz(AcademicTask):
         return (self.correct_answers / self.__total_questions) * self.max_points
 
     def get_details(self) -> None:
-        print(
-            f"[QUIZ] {self.title} - Max Points: {self.max_points} | "
-            f"Questions: {self.__total_questions}"
-        )
+        print("[QUIZ]", self.title, "- Max Points:", self.max_points, "| Questions:", self.__total_questions)
+Compose
+Write to Nikolai Espina
