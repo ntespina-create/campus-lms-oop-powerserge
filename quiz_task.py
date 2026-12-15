@@ -19,5 +19,4 @@ class Quiz(AcademicTask):
 
     def get_details(self) -> None:
         print("[QUIZ]", self.title, "- Max Points:", self.max_points, "| Questions:", self.__total_questions)
-Compose
-Write to Nikolai Espina
+
