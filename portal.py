@@ -1,18 +1,13 @@
-class Portal:
-    def __init__(self, course_name):
+class CoursePortal:
+    def __init__(self, course_name: str) -> None:
         self.course_name = course_name
-        self.__is_locked = False 
-        self.submissions = []
+        self.__is_locked = False
 
-    
-    def lock_portal(self):
+    def lock_portal(self) -> None:
         self.__is_locked = True
-        print(f"The portal for {self.course_name} is now locked.")
+        print("Deadline passed. Portal locked.")
 
-   
-    def submit_assignment(self, student_name, work):
+    def accept_submission(self, student_name: str) -> None:
         if self.__is_locked:
-            raise PermissionError("Submission failed: The deadline has passed and the portal is locked.")
-        
-        self.submissions.append({"student": student_name, "work": work})
-        print(f"Success: {student_name}'s work has been submitted.")
+            raise ValueError("Error: Deadline has passed. Submission rejected.")
+        print("Submission accepted for", student_name)
