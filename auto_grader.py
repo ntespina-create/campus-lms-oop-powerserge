@@ -5,4 +5,4 @@ class BatchGrader:
             task.get_details()
             score = task.grade_work()
             student_profile.add_points(score)
-        print("\nFinal Grade Processed! Total Score:", student_profile.get_current_score())
+        print("Final Grade Processed! Total Score:", student_profile.get_current_score())
